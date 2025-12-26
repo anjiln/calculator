@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+  margin: 0;
+  height: 100vh;
+  background: #e1c4ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CALCULATOR CARD */
+.calculator {
+  width: 330px;
+  height: 560px;
+  border-radius: 32px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+#themeToggle {
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* DISPLAY */
+.display {
+  height: 120px;
+  margin: 20px 0;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#expression {
+  font-size: 20px;
+  color: var(--subtext);
+  min-height: 28px;
+}
+
+#result {
+  font-size: 36px;
+  color: var(--accent);
+  min-height: 44px;
+}
+
+/* KEYPAD */
+.keys {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 18px;
+}
+
+/* BUTTONS */
+.key {
+  border: none;
+  border-radius: 18px;
+  background: var(--key-bg);
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.15s ease;
+}
+
+.key:active {
+  transform: scale(0.96);
+}
+
+/* SPECIAL BUTTONS */
+.operator {
+  color: var(--accent);
+}
+.clear {
+  color: #ff4d4d;
+}
+
+.equal {
+  background: var(--accent);
+  color: white;
+  font-size: 22px;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+/* LIGHT THEME */
+body.light {
+  --bg: #ffffff;
+  --text: #222;
+  --subtext: #777;
+  --key-bg: #f3f3f3;
+  --accent: #e84a8a;
+}
+
+/* DARK THEME */
+body.dark {
+  --bg: #121212;
+  --text: #eeeeee;
+  --subtext: #aaaaaa;
+  --key-bg: #1f1f1f;
+  --accent: #ff6fae;
+}
